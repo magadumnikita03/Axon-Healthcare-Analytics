@@ -53,12 +53,18 @@ SQL | Excel | Data Analysis | Power BI | Tableau | Data Visualization | KPI Repo
 
 ### 1. Excel – AXON Healthcare Dashboard
 
-![Excel Dashboard](Dashboard Screenshots/Excel Dashboard.png)
+![Excel Dashboard](Dashboard%20Screenshots/Excel%20Dashboard.png)
 
 ### 2. Power BI – AXON Healthcare Billing & Revenue Analytics
 
-![Power BI Dashboard](Dashboard-Screenshots/Power%20Bi%20Dashboard.png)
+![Power BI Dashboard](Dashboard%20Screenshots/Power%20BI%20Dashboard.png)
 
 ### 3. Tableau – Hospital Operations Overview
 
-![Tableau Dashboard](Dashboard-Screenshots/Tableau%20Dashboard.png)
+![Tableau Dashboard](Dashboard%20Screenshots/Tableau%20Dashboard.png)
+
+
+
+
+
+
